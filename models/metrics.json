@@ -1,0 +1,19 @@
+{
+  "test_accuracy": 1.0,
+  "negative_precision": 1.0,
+  "negative_recall": 1.0,
+  "positive_precision": 1.0,
+  "positive_recall": 1.0,
+  "confusion_matrix": [
+    [
+      5000,
+      0
+    ],
+    [
+      0,
+      5000
+    ]
+  ],
+  "training_samples": 40000,
+  "test_samples": 10000
+}

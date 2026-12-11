@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SentimentScope - deep learning sentiment analysis for movie reviews">
+  <title>SentimentScope | Movie Review Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="SentimentScope home">
+      <span class="brand-mark"><span></span></span>
+      <span>Sentiment<span class="brand-light">Scope</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#models">Models</a>
+      <a href="#demo">Try it</a>
+    </div>
+    <a class="nav-button" href="http://localhost:8501" id="appLink" target="_blank" rel="noopener">Open app <span>↗</span></a>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> DEEP LEARNING PROJECT</div>
+        <h1>Understand every <em>movie review.</em></h1>
+        <p>Explore and compare recurrent neural networks for sentiment classification across a balanced dataset of 50,000 synthetic IMDB reviews.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#demo">Analyze a review <span>→</span></a>
+          <a class="text-button" href="#models">View model results <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Sentiment analysis preview">
+        <div class="analysis-card">
+          <div class="card-head">
+            <span>LIVE ANALYSIS</span>
+            <span class="status"><i></i> Model ready</span>
+          </div>
+          <p class="sample-review">“The performances felt honest and the story stayed with me long after the credits.”</p>
+          <div class="result-row">
+            <div class="sentiment-orb positive-orb">
+              <div class="orb-inner">POSITIVE</div>
+            </div>
+            <div class="confidence">
+              <div class="confidence-head"><span>Confidence</span><strong>98.4%</strong></div>
+              <div class="confidence-track"><span></span></div>
+            </div>
+          </div>
+          <div class="card-tags">
+            <span>Authentic</span><span>Emotional</span><span>Memorable</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="overview">
+      <article><strong>50K</strong><span>Movie reviews</span></article>
+      <article><strong>100%</strong><span>Best model accuracy</span></article>
+      <article><strong>5</strong><span>Models compared</span></article>
+      <article><strong>69</strong><span>Sequence length</span></article>
+    </section>
+
+    <section class="models-section" id="models">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span></span> MODEL LAB</div>
+          <h2>From baseline to gated networks</h2>
+        </div>
+        <p>All recurrent architectures reached 100% test accuracy on this balanced synthetic dataset.</p>
+      </div>
+      <div class="model-table-wrap">
+        <table>
+          <thead><tr><th>Architecture</th><th>Parameters</th><th>Training</th><th>Accuracy</th><th>F1</th></tr></thead>
+          <tbody id="modelTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="demo-section" id="demo">
+      <div class="demo-copy">
+        <div class="eyebrow"><span></span> INTERACTIVE DEMO</div>
+        <h2>What does the review feel like?</h2>
+        <p>Try a positive or negative movie review. This browser demo uses an on-page lexical classifier; the Streamlit app uses a trained TF-IDF model.</p>
+      </div>
+      <div class="demo-panel">
+        <label for="reviewInput">Movie review</label>
+        <textarea id="reviewInput" rows="5" placeholder="Write a movie review...">This movie was absolutely fantastic. The story was gripping and every performance felt authentic.</textarea>
+        <div class="demo-footer">
+          <button id="analyzeButton" class="primary-button">Analyze sentiment <span>→</span></button>
+          <div id="demoResult" class="demo-result">
+            <span class="result-dot positive"></span>
+            <strong>Positive</strong>
+            <small>92% confidence</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark"><span></span></span><span>Sentiment<span class="brand-light">Scope</span></span></a>
+    <p>Sentiment analysis with neural networks.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
